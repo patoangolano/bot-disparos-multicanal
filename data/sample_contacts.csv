@@ -1,0 +1,4 @@
+id,name,phone,email,tags,channels
+1,Ana Silva,+5511999999999,ana@example.com,participante,"sms,whatsapp,email"
+2,Caio Lima,+5511888888888,caio@example.com,palestrante,"whatsapp,email"
+3,Rosa Souza,+5511777777777,rosa@example.com,fornecedor,"sms,email"
